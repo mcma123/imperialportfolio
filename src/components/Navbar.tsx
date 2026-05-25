@@ -16,7 +16,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md">
       <div className="max-w-[1400px] mx-auto px-6 md:px-12 flex items-center justify-between h-20">
         <a href="#" className="font-display text-sm font-bold tracking-[0.3em] uppercase text-foreground">
-          MCMARSH
+          Innovation Imperial
         </a>
 
         <div className="hidden md:flex items-center gap-10">

@@ -16,6 +16,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Business Operating System",
+    description: "An AI-powered business operating system designed for enterprise efficiency.",
+    category: "ai",
+    imageSrc: "/placeholder.svg",
+    videoSrc: "/Business operating system .mp4",
+    href: "#",
+  },
+  {
     title: "Agent Imperial",
     description: "Full-stack AI business assistant with real-time intelligence, CRM, and executive consulting powered by multi-domain LLMs.",
     category: "ai",

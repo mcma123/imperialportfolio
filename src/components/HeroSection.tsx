@@ -55,7 +55,7 @@ const HeroSection = () => {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="font-display text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-bold leading-[0.92] tracking-tight mb-7 md:mb-8"
           >
-            <span className="text-foreground">I BUILD</span>
+            <span className="text-foreground">WE BUILD</span>
             <br />
             <TypingAnimation />
           </motion.h1>

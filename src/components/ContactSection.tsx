@@ -6,8 +6,8 @@ const contacts = [
   {
     icon: Mail,
     label: "Email",
-    value: "Mcmarsh.fif@gmail.com",
-    href: "mailto:Mcmarsh.fif@gmail.com",
+    value: "office@innovationimperial.net",
+    href: "mailto:office@innovationimperial.net",
   },
   {
     icon: Phone,
@@ -18,8 +18,8 @@ const contacts = [
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "Mcmarsh Dzwimbu",
-    href: "https://www.linkedin.com/in/mcmarsh-dzwimbu-16a4b02b6/",
+    value: "Innovation Imperial",
+    href: "https://www.linkedin.com/company/innovation-imperial/?viewAsMember=true",
   },
 ];
 
